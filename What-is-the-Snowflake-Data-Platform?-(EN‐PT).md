@@ -58,7 +58,7 @@ If you need a reliable, high-performance, and easy-to-manage data platform, **Sn
 
 ---
 
-## O que é a Snowflake Data Platform? (PT)
+## O que é o Snowflake Data Platform? (PT)
 
 **Snowflake** é uma plataforma de dados moderna, baseada em nuvem, que oferece soluções de armazenamento, processamento e análise de grandes volumes de dados. Ela foi projetada para ser altamente escalável e otimizada para a nuvem, permitindo que empresas e organizações integrem, compartilhem e analisem dados de forma rápida e eficiente, sem precisar se preocupar com a infraestrutura subjacente.
 
