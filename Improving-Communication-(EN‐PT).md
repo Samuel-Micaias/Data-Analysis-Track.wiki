@@ -1,5 +1,3 @@
-# Improving Communication / Melhorando a Comunicação
-
 ## 1. Active Listening / Escuta ativa
 - **EN:** Give your full attention to the speaker, avoid interruptions, and show that you understand.  
 - **PT:** Preste atenção total ao interlocutor, evite interrupções e demonstre que compreendeu.
