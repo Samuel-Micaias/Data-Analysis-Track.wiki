@@ -26,6 +26,41 @@
 - **Flexibility**: Git allows for a high degree of flexibility in workflows, from centralized to decentralized models.
 - **Backup**: Since each developer has a local copy of the repository, Git provides a backup in case of server failures.
 
+## What is GitHub? (EN)
+
+**GitHub** is a cloud-based platform that provides hosting for Git repositories, enabling developers to store, share, and collaborate on projects. It offers powerful features like issue tracking, pull requests, continuous integration, and Git-based version control to streamline collaboration. GitHub is widely used in both open-source and private projects to manage code and collaborate with others.
+
+### Key Features of GitHub
+
+1. **Repository Hosting**:
+   - GitHub hosts Git repositories, allowing users to store their code securely in the cloud.
+
+2. **Collaboration Tools**:
+   - GitHub offers features like **pull requests**, **issues**, and **discussions** to help developers collaborate effectively.
+
+3. **Version Control Integration**:
+   - GitHub is tightly integrated with Git, providing version control for managing code changes and history.
+
+4. **Documentation and Wikis**:
+   - GitHub allows developers to create project documentation and wikis to make their codebase more accessible and easier to understand.
+
+5. **CI/CD Pipelines**:
+   - GitHub supports continuous integration (CI) and continuous delivery (CD) through integrations with tools like **GitHub Actions**, enabling automated testing and deployment.
+
+6. **Public and Private Repositories**:
+   - Users can create both public and private repositories, making it ideal for open-source projects as well as private development.
+
+### Benefits of GitHub
+
+- **Collaboration**: GitHub enables team collaboration with features like pull requests, comments, and issue tracking.
+- **Open Source Community**: It is a hub for open-source projects, allowing developers from all over the world to contribute to and maintain projects.
+- **Integrations**: GitHub integrates with a wide range of tools and services for automation, testing, and deployment.
+- **Version Control**: GitHub's integration with Git ensures that all code changes are tracked and managed effectively.
+
+## Conclusion
+
+**Git** and **GitHub** are essential tools for modern software development. While **Git** is a distributed version control system that helps developers manage changes in their code, **GitHub** is a platform that allows developers to store, collaborate, and share their Git repositories. Together, they streamline the process of version control, collaboration, and project management, making them vital for both individual developers and teams.
+
 ---
 
 ## O que é o Git? (PT)
@@ -58,36 +93,6 @@
 
 ---
 
-## What is GitHub? (EN)
-
-**GitHub** is a cloud-based platform that provides hosting for Git repositories, enabling developers to store, share, and collaborate on projects. It offers powerful features like issue tracking, pull requests, continuous integration, and Git-based version control to streamline collaboration. GitHub is widely used in both open-source and private projects to manage code and collaborate with others.
-
-### Key Features of GitHub
-
-1. **Repository Hosting**:
-   - GitHub hosts Git repositories, allowing users to store their code securely in the cloud.
-
-2. **Collaboration Tools**:
-   - GitHub offers features like **pull requests**, **issues**, and **discussions** to help developers collaborate effectively.
-
-3. **Version Control Integration**:
-   - GitHub is tightly integrated with Git, providing version control for managing code changes and history.
-
-4. **Documentation and Wikis**:
-   - GitHub allows developers to create project documentation and wikis to make their codebase more accessible and easier to understand.
-
-5. **CI/CD Pipelines**:
-   - GitHub supports continuous integration (CI) and continuous delivery (CD) through integrations with tools like **GitHub Actions**, enabling automated testing and deployment.
-
-6. **Public and Private Repositories**:
-   - Users can create both public and private repositories, making it ideal for open-source projects as well as private development.
-
-### Benefits of GitHub
-
-- **Collaboration**: GitHub enables team collaboration with features like pull requests, comments, and issue tracking.
-- **Open Source Community**: It is a hub for open-source projects, allowing developers from all over the world to contribute to and maintain projects.
-- **Integrations**: GitHub integrates with a wide range of tools and services for automation, testing, and deployment.
-- **Version Control**: GitHub's integration with Git ensures that all code changes are tracked and managed effectively.
 
 ---
 
@@ -124,8 +129,6 @@
 
 ---
 
-## Conclusion / Conclusão
-
-**Git** and **GitHub** are essential tools for modern software development. While **Git** is a distributed version control system that helps developers manage changes in their code, **GitHub** is a platform that allows developers to store, collaborate, and share their Git repositories. Together, they streamline the process of version control, collaboration, and project management, making them vital for both individual developers and teams.
+## Conclusão
 
 **Git** e **GitHub** são ferramentas essenciais para o desenvolvimento de software moderno. Enquanto o **Git** é um sistema de controle de versão distribuído que ajuda os desenvolvedores a gerenciar alterações no código, o **GitHub** é uma plataforma que permite armazenar, colaborar e compartilhar repositórios Git. Juntas, elas agilizam o processo de controle de versão, colaboração e gerenciamento de projetos, tornando-se vitais para desenvolvedores individuais e equipes.
