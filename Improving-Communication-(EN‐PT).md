@@ -38,6 +38,6 @@
 - **EN:** Take public speaking or storytelling courses to improve your skills.  
 - **PT:** Faça cursos de oratória ou técnicas de storytelling para melhorar suas habilidades.
 
-## Videos/Posdcast
+## Videos/Podcast
 
 - [Think Fast, Talk Smart: Communication Techniques](https://www.youtube.com/watch?v=HAnw168huqA)
