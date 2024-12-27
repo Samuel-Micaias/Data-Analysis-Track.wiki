@@ -1,5 +1,3 @@
-# O que é o **Power BI**?
-
 **Power BI** é uma suíte de ferramentas de análise de dados desenvolvida pela Microsoft, que permite transformar dados brutos em informações significativas e interativas. Com o Power BI, é possível criar relatórios e dashboards dinâmicos, permitindo que os usuários tomem decisões mais informadas baseadas em dados visuais.
 
 ## Principais Componentes do Power BI
