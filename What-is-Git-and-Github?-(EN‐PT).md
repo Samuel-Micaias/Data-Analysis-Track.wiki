@@ -1,4 +1,4 @@
-## What is Git? (EN)
+## Git (EN)
 
 **Git** is a distributed version control system used for tracking changes in source code during software development. It helps developers manage and collaborate on code, enabling them to track history, collaborate with others, and revert changes when necessary. Unlike traditional version control systems, Git allows each user to have a local copy of the entire codebase, which makes it faster and more flexible.
 
@@ -26,7 +26,7 @@
 - **Flexibility**: Git allows for a high degree of flexibility in workflows, from centralized to decentralized models.
 - **Backup**: Since each developer has a local copy of the repository, Git provides a backup in case of server failures.
 
-## What is GitHub? (EN)
+## GitHub (EN)
 
 **GitHub** is a cloud-based platform that provides hosting for Git repositories, enabling developers to store, share, and collaborate on projects. It offers powerful features like issue tracking, pull requests, continuous integration, and Git-based version control to streamline collaboration. GitHub is widely used in both open-source and private projects to manage code and collaborate with others.
 
@@ -63,7 +63,7 @@
 
 ---
 
-## O que é o Git? (PT)
+## Git (PT)
 
 **Git** é um sistema de controle de versão distribuído utilizado para rastrear mudanças no código-fonte durante o desenvolvimento de software. Ele ajuda os desenvolvedores a gerenciar e colaborar no código, permitindo o acompanhamento do histórico, a colaboração com outros e o retorno a versões anteriores quando necessário. Ao contrário dos sistemas tradicionais de controle de versão, o Git permite que cada usuário tenha uma cópia local de todo o repositório, o que o torna mais rápido e flexível.
 
@@ -96,7 +96,7 @@
 
 ---
 
-## O que é o GitHub? (PT)
+## GitHub (PT)
 
 **GitHub** é uma plataforma baseada na nuvem que oferece hospedagem para repositórios Git, permitindo que os desenvolvedores armazenem, compartilhem e colaborem em projetos. Ela oferece recursos poderosos como rastreamento de problemas (issues), pull requests, integração contínua (CI) e controle de versão baseado no Git para otimizar a colaboração. O GitHub é amplamente utilizado em projetos tanto de código aberto quanto privados para gerenciar o código e colaborar com outros desenvolvedores.
 
