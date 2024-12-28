@@ -133,6 +133,7 @@
 
 **Git** e **GitHub** são ferramentas essenciais para o desenvolvimento de software moderno. Enquanto o **Git** é um sistema de controle de versão distribuído que ajuda os desenvolvedores a gerenciar alterações no código, o **GitHub** é uma plataforma que permite armazenar, colaborar e compartilhar repositórios Git. Juntas, elas agilizam o processo de controle de versão, colaboração e gerenciamento de projetos, tornando-se vitais para desenvolvedores individuais e equipes.
 
-## Videos/Courses
+## Courses/Tutorials
 
+[Git & GitHub Tutorial for Beginners](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR)
 [Curso gratuito Git e Github](https://www.youtube.com/watch?v=2c7yWlpWDJM&list=PLcoYAcR89n-qbO7YAVj5S0alABLis_QVU&index=1)
