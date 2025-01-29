@@ -1,0 +1,1 @@
+![](https://it-s.com/wp-content/webp-express/webp-images/uploads/2021/08/top-15-data-analysis-tools-for-managing-data-like.png.webp)
